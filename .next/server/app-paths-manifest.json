@@ -1,0 +1,7 @@
+{
+  "/products/[brandId]/[productId]/page": "app/products/[brandId]/[productId]/page.js",
+  "/warranty/page": "app/warranty/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/page": "app/page.js",
+  "/about/page": "app/about/page.js"
+}
